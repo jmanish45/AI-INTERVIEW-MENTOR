@@ -1,0 +1,25 @@
+.button {
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.75rem;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out, transform 0.05s ease-in-out;
+    width: 100%;
+
+    &.primary-button {
+        background-color: #f4155f;
+        color: white;
+
+        &:hover {
+            background-color: #ff528b;
+            color: rgb(53, 42, 42)
+        }
+    }
+
+    &:active {
+        transform: scale(0.95);
+    }
+}
